@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Mark Anthon Argel
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Mark Anthon Argel, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,63 +10,60 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Mark Anthon Argel
+- **Location:** Baguio City, Philippines (on-site/hybrid in Baguio only, or fully remote; no relocation)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Intermediate (professional working use) |
+  | Filipino | Native |
+  | Ilocano | Fluent |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Part-time Software Engineer at Falter Media (since Oct 2026); open to new roles
+- **LinkedIn headline:** "[TO CONFIRM]"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** Philippines: citizen, no sponsorship needed; Other countries: remote only (works from the Philippines)
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **BS Information Technology, specialization in Cisco Networking** (2021-2025) - University of Baguio
+  - Thesis: "Network Security for a Public Senior High School in Baguio City" (Best in Research Award)
+  - Topics: Cisco networking, network security, cybersecurity competitions (uCTF, HackForGov, APJC NetAcad Riders)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Engineer (Part time)** (Oct 2026 - Present) - **Falter Media**
+  - React frontend for a mobile app; Node.js/TypeScript backend services and APIs
+  - PostgreSQL and Supabase data management
+  - Uses Claude Code to speed up development, debugging and delivery; reviews and tests AI-assisted code
+- **FullStack Developer** (Oct 2025 - Dec 2026) - **Forhu, Incorporated**
+  - Built core platform BoostK.com (Node, React, Prisma, PostgreSQL)
+  - Shipped Korean-market business website within first month; live chat translation feature
+  - n8n workflow automations for startup operations
+- **Data Entry Specialist** (June 2025 - Oct 2025) - **Global Agility Solutions, LLC**
+  - US multi-state license plate data at 99.80% accuracy
+- **PHP Web Developer Intern** (Feb 2025 - May 2025) - **City Government of Baguio, MITD** (Baguio City)
+  - Backend for the official Baguio City website (Laravel, PostgreSQL); frontend with Vue.js/Nuxt.js
+- **Web Developer, Freelance** (Jan 2023 - June 2023)
+  - Custom client websites in HTML, CSS, JavaScript
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** JavaScript/TypeScript, Node.js, React, PostgreSQL, Prisma, Supabase
+- **Secondary:** PHP/Laravel, Vue.js/Nuxt.js, Angular, Java, HTML/CSS, n8n automation
+- **Domain:** Full-stack web development; networking (OSPF, BGP, VLAN, NAT, DHCP, DNS); network security
+- **Software:** Claude Code, Cisco Packet Tracer, GNS3, Wireshark
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **CCNA: Cybersecurity Essentials** - Cisco - completed 2023
+- **CCNA: Enterprise Networking, Security & Automation** - Cisco - completed 2023
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Best in Research Award - University of Baguio (2025)
+- Pioneer participant - Trend Micro uCTF and DICT HackForGov3
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
@@ -92,8 +86,8 @@ Gate in 04-job-evaluation.md; /setup asks. -->
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- On-site or hybrid work outside Baguio City (relocation)
+- None others yet
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

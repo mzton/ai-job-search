@@ -12,108 +12,124 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+<!-- Drafted 2026-12-18 from the resume. Location assumption: Baguio City + remote (PH-based or worldwide).
+     Confirmed: on-site/hybrid in Baguio only; remote from anywhere (PH or foreign employers). -->
+
+Primary:
+- **linkedin.com/jobs** - LinkedIn job listings (filter: Philippines / Baguio City, plus Remote); also covered by the community `linkedin-search` CLI once installed
+- **jobstreet.com.ph** - largest general job board in the Philippines
+- **onlinejobs.ph** - remote roles for Philippine-based workers (common for foreign startups)
+- **kalibrr.com** - PH tech / startup job board (optional)
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Working languages are English, Filipino and Ilocano, but PH tech postings are written in English, so queries are English only. Combine each query with location terms (Baguio, Philippines, Remote) where the site supports it.
 
-Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
+Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag carries it). **WebSearch-only** blocks are Google syntax for the fallback path and are never passed to a CLI.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+### Priority 1: Full-stack / JavaScript web development
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+Strongest and most recent experience (Falter Media, Forhu): Node.js, TypeScript, React, PostgreSQL, Prisma, Supabase.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Full Stack Developer
+Software Engineer
+Node.js Developer
+React Developer
+TypeScript Developer
+Junior Software Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:jobstreet.com.ph "Full Stack Developer" Baguio
+site:jobstreet.com.ph "Node.js" developer Philippines remote
+site:linkedin.com/jobs "Full Stack Developer" Philippines remote
+site:linkedin.com/jobs "React Developer" Baguio OR remote Philippines
+site:onlinejobs.ph "Full Stack Developer" React Node
+site:kalibrr.com "Software Engineer" Node React
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Backend / automation
 
-These match your domain expertise.
+Backend APIs, PostgreSQL, PHP/Laravel (Baguio City government internship), n8n workflow automation.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Backend Developer
+Laravel Developer
+PHP Developer
+Automation Developer
+n8n
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:jobstreet.com.ph "Backend Developer" Node OR Laravel Philippines
+site:linkedin.com/jobs "Laravel Developer" Philippines
+site:onlinejobs.ph n8n automation developer
+site:onlinejobs.ph "Backend Developer" PostgreSQL
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Network engineering / cybersecurity
 
-Adjacent roles you could pivot into.
+Degree specialization in Cisco Networking, two Cisco certificates, Best in Research thesis on network security, CTF competitions.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Network Engineer
+Junior Network Engineer
+Network Administrator
+Cybersecurity Analyst
+SOC Analyst
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:jobstreet.com.ph "Network Engineer" Baguio
+site:jobstreet.com.ph "SOC Analyst" Philippines
+site:linkedin.com/jobs "Network Engineer" Baguio OR Philippines
+site:linkedin.com/jobs "Cybersecurity Analyst" Philippines junior
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Broader technical
 
-Wider net for general technical roles.
+Wider net for general IT / web roles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Web Developer
+IT Support Engineer
+Frontend Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:jobstreet.com.ph "Web Developer" Baguio
+site:linkedin.com/jobs "Web Developer" Philippines remote
+site:jobstreet.com.ph "IT Support" Baguio
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location is acceptable:
+- Baguio City and surrounding areas (La Trinidad, Itogon, Tuba)
+- Remote (Philippines-based or worldwide remote that hires from the Philippines)
+- Hybrid based in Baguio
+- Pangasinan / La Union / Metro Manila on-site or hybrid (too far, exclude)
+- Remote roles from foreign employers are fine as long as they hire Philippines-based workers (no relocation or visa)
 
 ## Language Filter
 
